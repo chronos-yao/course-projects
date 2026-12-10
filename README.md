@@ -38,12 +38,12 @@ Built a Git-style command-line version control system with staging, commits, bra
 
 Co-developed a geometric set-cover solver for radio tower placement. A two-stage greedy heuristic prioritized sites by marginal coverage gain, then penalized overlap with selected towers when ranking the remaining candidates.
 
-## Source downloads
+## Source repositories
 
-- [Encrypted File Storage and Sharing](./cs161-encrypted-file-storage.zip)
-- [Provable Robustness for Neural Classifiers](./eecs127-neural-classifier-robustness.zip) — original notebook snapshot, with two unfinished code cells
-- [Build Your Own World](./cs61b-build-your-own-world.zip)
-- [Gitlet](./cs61b-gitlet.zip)
-- [Radio Tower Placement Optimizer](./cs170-radio-tower-placement.zip)
+- [Encrypted File Storage and Sharing](https://github.com/chronos-yao/cs161-encrypted-file-storage)
+- [Provable Robustness for Neural Classifiers](https://github.com/chronos-yao/eecs127-neural-classifier-robustness) — original notebook snapshot
+- [Build Your Own World](https://github.com/chronos-yao/cs61b-build-your-own-world)
+- [Gitlet](https://github.com/chronos-yao/cs61b-gitlet)
+- [Radio Tower Placement Optimizer](https://github.com/chronos-yao/cs170-radio-tower-placement)
 
 Pacman AI Agents is listed above as a project summary. Its source files are unavailable in the archived submissions.
